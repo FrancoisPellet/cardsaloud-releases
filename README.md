@@ -28,11 +28,12 @@ Au premier téléchargement, Android demande d'autoriser l'installation depuis l
 
 ## Mises à jour
 
-Depuis la version 0.3.0, l'appli se met à jour toute seule : quand elle est ouverte, au plus une fois par jour, elle regarde s'il existe une version plus récente ici et, s'il y en a une, la télécharge **en Wi-Fi seulement**.
+Depuis la version 0.3.0, l'appli se met à jour toute seule : quand elle est ouverte, au plus une fois par jour, elle regarde s'il existe une version plus récente ici et, s'il y en a une, la télécharge **en Wi-Fi**. Sans Wi-Fi, elle la propose et c'est l'utilisateur qui décide (ci-dessous).
 
 - **Android 12 et plus** : la mise à jour s'installe sans rien demander, quand l'appli est mise de côté en dehors d'une partie. Au lancement suivant, l'appli dit « L’appli a été mise à jour, version… » à la place de « Prêt ».
 - **Android 8 à 11**, ou quand Android demande une confirmation : l'appli dit « Une mise à jour est prête, version… » et un bouton bleu « Mettre à jour » apparaît en haut de l'écran « Quel jeu ? » : appui court pour entendre la version, appui long pour installer, puis confirmer dans la fenêtre d'Android.
 - **Une fois, après l'installation** : autoriser l'appli à installer des applis inconnues (Paramètres → Applis → Accès spécial → Installer des applis inconnues → CardsAloud). Sans cela, Android demande une confirmation à chaque mise à jour.
+- **Sans Wi-Fi**, depuis la version 0.4.0 : l'appli dit, par exemple, « Une mise à jour est disponible, version 0 point 4 point 0, 59 mégaoctets à télécharger sans Wi-Fi. » et le bouton bleu « Mettre à jour (0.4.0, 59 Mo) » apparaît sur l'écran « Quel jeu ? » : appui court pour entendre la version et le poids, appui long pour la télécharger sur la connexion du moment. Ne pas répondre vaut refus : l'appli n'en reparle pas avant six heures. Une fois téléchargée, la suite est la même qu'en Wi-Fi, et l'appli dit quand c'est fini ou si le téléchargement a échoué.
 
 Une version antérieure à 0.3.0 ne sait pas se mettre à jour : la réinstaller une fois avec le lien ci-dessus. Ce lien donne toujours la dernière version, pour qui préfère installer à la main.
 
